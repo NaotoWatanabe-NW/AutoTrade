@@ -1,0 +1,21 @@
+fastapi==0.115.0
+uvicorn[standard]==0.30.6
+yfinance==0.2.51
+pandas==2.2.3
+numpy==1.26.4
+python-dateutil==2.9.0
+
+# ML データ層 (spec_01)
+oandapyV20==0.7.2
+pyarrow==24.0.0
+python-dotenv==1.0.1
+
+# ML 特徴量・HPO (spec_02 / spec_03)
+scikit-learn==1.7.2
+optuna==4.9.0
+
+# ML モデル本体 (spec_04) — CUDA 同梱 wheel（RTX 3050 / VRAM 6GB）
+torch==2.12.0
+
+# MT5 アダプタ (spec_05) — Windows 専用。Linux では skip される
+MetaTrader5==5.0.45 ; sys_platform == "win32"

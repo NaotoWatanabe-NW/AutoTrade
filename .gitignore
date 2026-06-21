@@ -1,0 +1,17 @@
+# 秘密情報
+.env
+
+# ML データキャッシュ・成果物
+backend/ml/data/cache/
+backend/ml/artifacts/
+optuna.db
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+
+# Node
+node_modules/
+.next/
